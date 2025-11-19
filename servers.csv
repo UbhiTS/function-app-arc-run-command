@@ -1,0 +1,4 @@
+server_name,resource_group,location,command
+winsrv2019,az-arc-rg,eastus,hostname
+winsrv2022,az-arc-rg,eastus,"Get-ComputerInfo | Select-Object CsName,OsName,OsVersion"
+winsrv2025,az-arc-rg,eastus,uptime

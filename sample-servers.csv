@@ -1,0 +1,4 @@
+server_name,resource_group,location,command
+arc-server-01,rg-arc-servers-prod,eastus,hostname
+arc-server-02,rg-arc-servers-prod,eastus,"Get-ComputerInfo | Select-Object CsName,OsName,OsVersion"
+arc-server-03,rg-arc-servers-dev,westus,uptime
